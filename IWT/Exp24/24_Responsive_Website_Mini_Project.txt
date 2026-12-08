@@ -1,0 +1,8 @@
+Experiment No. 24: Complete Responsive Website Mini Project
+1. This experiment combines the main skills learned in the practical file.
+2. HTML5 is used to create the webpage structure and content.
+3. CSS3 is used to style the page and make it responsive.
+4. Bootstrap helps create navigation bars, cards, and grid layouts.
+5. The website includes a student introduction and project section.
+6. The webpage is tested and optimized for different devices.
+7. Finally, the complete website is deployed online.

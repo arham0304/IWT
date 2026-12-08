@@ -1,0 +1,8 @@
+Experiment No. 10: Making a Webpage Accessible
+1. This experiment improves a webpage so more people can use it.
+2. Semantic HTML tags make the page structure clearer.
+3. Labels explain the purpose of form fields.
+4. Alternative text describes images for users who cannot see them.
+5. Keyboard navigation helps users move without a mouse.
+6. Clear focus styles show which control is selected.
+7. These features make the student portal more accessible.

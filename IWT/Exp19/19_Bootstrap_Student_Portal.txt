@@ -1,0 +1,8 @@
+Experiment No. 19: Student Portal Using Bootstrap
+1. This experiment creates a student portal with Bootstrap.
+2. A navbar provides links to areas such as Home and Courses.
+3. A profile card displays basic student information.
+4. A form allows the student to enter a leave reason.
+5. Bootstrap buttons provide ready-made button styles.
+6. Grid classes arrange the profile and form in columns.
+7. The layout adjusts for different screen sizes.

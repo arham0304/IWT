@@ -1,0 +1,8 @@
+Experiment No. 12: CSS Selectors and Inheritance
+1. This experiment demonstrates different CSS selectors.
+2. An element selector styles all elements of a chosen type.
+3. A class selector styles elements with a particular class name.
+4. An ID selector targets one element with a specific ID.
+5. Attribute and combined selectors target elements in other ways.
+6. Specificity decides which CSS rule has priority.
+7. Inheritance allows some styles to pass from parent to child elements.

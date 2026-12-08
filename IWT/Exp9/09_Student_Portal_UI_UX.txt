@@ -1,0 +1,8 @@
+Experiment No. 9: Student Portal and UI/UX Design
+1. This experiment creates a simple student portal webpage.
+2. A navigation menu helps users move around the portal.
+3. Content sections display student details and information.
+4. A form allows students to submit a query or message.
+5. Buttons make it easy to send information.
+6. Feedback messages tell users when an action is completed.
+7. A clear layout makes the portal easier to understand and use.

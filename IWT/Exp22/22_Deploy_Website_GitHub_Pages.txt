@@ -1,0 +1,8 @@
+Experiment No. 22: Deploying a Website on GitHub Pages
+1. This experiment publishes a static website using GitHub Pages.
+2. First, the main webpage file is named index.html.
+3. A new repository is created on GitHub for the project.
+4. The HTML, CSS, images, and other files are uploaded.
+5. In Settings, GitHub Pages is configured to use the main branch.
+6. The root folder is selected as the publishing location.
+7. The live website link is opened to check that it works.

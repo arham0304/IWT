@@ -1,0 +1,8 @@
+Experiment No. 23: Maintaining a Deployed Website
+1. This experiment updates and checks a published website.
+2. Webpage content can be changed in the project files.
+3. Broken internal and external links are checked and corrected.
+4. HTML and CSS validators are used to find code errors.
+5. Images should have useful alternative text.
+6. Keyboard use and page layout are checked on different screens.
+7. These steps help keep the website accurate and usable.

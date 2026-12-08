@@ -1,0 +1,8 @@
+Experiment No. 2: HTML5 Personal Profile Webpage
+1. This experiment creates a simple personal profile webpage.
+2. HTML5 provides the basic structure of the webpage.
+3. Headings and paragraphs are used to display information.
+4. Text tags make important words bold, italic, or highlighted.
+5. Comments are added to explain parts of the HTML code.
+6. Hyperlinks connect the page to websites or email addresses.
+7. The webpage displays the student's details in a browser.

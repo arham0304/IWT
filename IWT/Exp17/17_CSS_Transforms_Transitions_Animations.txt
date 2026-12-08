@@ -1,0 +1,8 @@
+Experiment No. 17: CSS Transforms, Transitions, and Animations
+1. This experiment adds movement and effects to a webpage.
+2. CSS transforms can change an element's size or position.
+3. A transition makes a style change happen smoothly.
+4. The hover effect can make a card grow when selected.
+5. Keyframe animations define changes at different points in time.
+6. The example uses an animation to make a badge blink.
+7. These effects make webpage elements more interactive.

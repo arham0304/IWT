@@ -1,0 +1,8 @@
+Experiment No. 11: Inline, Internal, and External CSS
+1. This experiment styles a webpage using three CSS methods.
+2. Inline CSS is written directly inside an HTML element.
+3. Internal CSS is written inside a style tag in the page head.
+4. External CSS is stored in a separate stylesheet file.
+5. CSS selectors choose which HTML elements to style.
+6. Colors, spacing, units, and fonts improve the page design.
+7. All three methods help control how a webpage looks.

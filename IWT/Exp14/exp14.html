@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Food Menu Flexbox</title>
+<style>
+.menu {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: space-around;
+gap: 15px;
+}
+.item {
+flex: 1 1 200px;
+max-width: 240px;
+border: 1px solid #888888;
+padding: 12px;
+background-color: #fff8e1;
+}
+</style>
+</head>
+<body>
+<h1>Canteen Menu</h1>
+<div class="menu">
+<div class="item"><h3>Sandwich</h3><p>Rs. 50</p></div>
+<div class="item"><h3>Tea</h3><p>Rs. 20</p></div>
+<div class="item"><h3>Maggi</h3><p>Rs. 40</p></div>
+</div>
+</body>
+</html>

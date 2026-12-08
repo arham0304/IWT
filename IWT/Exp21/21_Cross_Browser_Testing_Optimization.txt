@@ -1,0 +1,8 @@
+Experiment No. 21: Browser Testing and Website Optimization
+1. This experiment tests a webpage on different browsers and screens.
+2. The page is checked on Chrome, Edge, and Firefox.
+3. Mobile, tablet, and desktop screen sizes are tested.
+4. Images are resized to fit the available screen space.
+5. Lazy loading helps images load when they are needed.
+6. CSS can be combined and reduced to improve loading speed.
+7. Testing helps the webpage work better and load faster.

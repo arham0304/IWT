@@ -1,0 +1,8 @@
+Experiment No. 16: CSS Pseudo-Classes and Pseudo-Elements
+1. This experiment adds special effects to webpage elements.
+2. A pseudo-class styles an element in a particular state.
+3. The hover pseudo-class changes a button when the pointer is over it.
+4. The nth-child pseudo-class can select items by their position.
+5. The ::before pseudo-element adds content before an element.
+6. The ::after pseudo-element adds content after an element.
+7. These features add decoration without changing the HTML structure.

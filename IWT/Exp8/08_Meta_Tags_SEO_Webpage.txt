@@ -1,0 +1,8 @@
+Experiment No. 8: Meta Tags and Basic SEO
+1. This experiment creates a college course webpage.
+2. The title tag sets the name shown in the browser tab.
+3. Meta tags provide information about the webpage.
+4. The viewport tag helps the page fit different screen sizes.
+5. A favicon adds a small icon to the browser tab.
+6. Headings and semantic tags organize the page content.
+7. Description and keyword information support basic SEO.

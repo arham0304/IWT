@@ -1,0 +1,8 @@
+Experiment No. 18: Bootstrap Grid and Utility Classes
+1. This experiment builds a webpage layout using Bootstrap.
+2. Bootstrap provides ready-made classes for page design.
+3. A container holds the main webpage content.
+4. Rows divide the layout into horizontal groups.
+5. Columns arrange content side by side on larger screens.
+6. Responsive classes can make columns full-width on phones.
+7. Utility classes quickly add spacing, colors, and alignment.

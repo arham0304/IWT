@@ -1,0 +1,8 @@
+Experiment No. 6: HTML5 Student Registration Form
+1. This experiment creates an online student registration form.
+2. Text fields collect details such as the student's name.
+3. A password field is used to enter a password.
+4. Radio buttons allow the user to select one option.
+5. Checkboxes allow users to select more than one skill.
+6. Dropdowns and text areas collect extra information.
+7. Submit and reset buttons help complete or clear the form.

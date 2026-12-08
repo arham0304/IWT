@@ -1,0 +1,8 @@
+Experiment No. 15: Responsive Webpage Using Media Queries
+1. This experiment creates a news page for different screen sizes.
+2. Responsive design helps a page work on phones and computers.
+3. Relative units help elements adjust to available space.
+4. Viewport settings control how the page fits a device screen.
+5. Media queries apply CSS rules at selected screen widths.
+6. Breakpoints can change the layout for tablets and desktops.
+7. The same webpage becomes easier to use on different devices.

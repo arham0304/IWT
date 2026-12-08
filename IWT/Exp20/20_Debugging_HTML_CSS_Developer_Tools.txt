@@ -1,0 +1,8 @@
+Experiment No. 20: Finding and Fixing Webpage Errors
+1. This experiment checks a webpage for HTML and CSS errors.
+2. Browser Developer Tools help inspect the webpage structure.
+3. The Elements panel helps find incorrect or missing HTML tags.
+4. The Styles panel helps identify CSS mistakes.
+5. The Console and Network tabs can reveal broken links.
+6. W3C validators check whether HTML and CSS code is valid.
+7. Fixing these errors makes the webpage work correctly.

@@ -1,0 +1,8 @@
+Experiment No. 14: Responsive Menu Using Flexbox
+1. This experiment creates a food menu using CSS Flexbox.
+2. Flexbox arranges items inside a flexible container.
+3. Direction controls whether items appear in a row or column.
+4. Justify-content controls spacing along the main direction.
+5. Flex-wrap allows items to move onto another line.
+6. Gap adds space between menu cards.
+7. The layout adjusts when the available screen space changes.

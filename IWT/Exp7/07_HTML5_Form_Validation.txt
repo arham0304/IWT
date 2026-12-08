@@ -1,0 +1,8 @@
+Experiment No. 7: HTML5 Form Validation
+1. This experiment adds validation to a student registration form.
+2. The required attribute makes important fields compulsory.
+3. The pattern attribute checks whether text follows a format.
+4. Minlength and maxlength control the length of text.
+5. Min and max set the allowed range for number fields.
+6. The email input checks that an email address is entered.
+7. These rules help users submit more accurate information.

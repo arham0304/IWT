@@ -1,0 +1,8 @@
+Experiment No. 4: Course Information Webpage
+1. This experiment creates a webpage about a college course.
+2. Ordered lists show topics in a numbered sequence.
+3. Unordered lists show topics using bullet points.
+4. Nested lists display smaller topics under main topics.
+5. A table presents course details in rows and columns.
+6. Hyperlinks connect the page to useful learning websites.
+7. Navigation links help users move to different page sections.

@@ -1,0 +1,8 @@
+Experiment No. 13: CSS Box Model
+1. This experiment creates a product or service card using CSS.
+2. The box model explains how an element takes up space.
+3. Padding is the space between content and its border.
+4. Margin is the space outside the border.
+5. Borders and backgrounds help define the card's appearance.
+6. Width and height control the size of the card.
+7. Box-sizing makes the sizing of elements easier to manage.

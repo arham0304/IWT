@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Transforms, Transitions and Animations</title>
+<style>
+@keyframes moveBox {
+0% { transform: translateX(0); }
+50% { transform: translateX(20px); }
+100% { transform: translateX(0); }
+}
+.anim-box {
+display: inline-block;
+padding: 8px 14px;
+background-color: #ffca28;
+animation: moveBox 2s infinite;
+}
+.card {
+width: 240px;
+padding: 15px;
+border: 1px solid #999999;
+margin-top: 20px;
+transition: transform 0.3s;
+}
+.card:hover { transform: scale(1.03); }
+.btn {
+padding: 8px 12px;
+background-color: #1976d2;
+color: #ffffff;
+border: none;
+transition: background-color 0.3s;
+}
+.btn:hover { background-color: #0d47a1; }
+</style>
+</head>
+<body>
+<div class="anim-box">Animated Label</div>
+<div class="card">
+<img src="pic.jpg" alt="Sample image" width="200" height="120">
+<h3>Card Title</h3>
+<button class="btn" type="button">Hover Button</button>
+</div>
+</body>
+</html>

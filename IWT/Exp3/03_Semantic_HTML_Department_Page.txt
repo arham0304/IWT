@@ -1,0 +1,8 @@
+Experiment No. 3: Department Webpage Using Semantic HTML
+1. This experiment creates a webpage for a college department.
+2. Semantic HTML tags give meaning to different page sections.
+3. The header contains the department name and introduction.
+4. The navigation section provides links to page areas.
+5. Sections and articles display department and course information.
+6. The aside area can show notices or extra information.
+7. The footer displays the department's closing details.
